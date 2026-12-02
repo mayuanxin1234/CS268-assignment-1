@@ -44,7 +44,9 @@ model/ns3sionna/models
 
 ```
 
-You should investigate 4 different densities, baseline (no buildings), low density, medium density and high density. Report the wideband path loss(dB), Reference Signal Received Power (dBm), location of your trasnmitter and receiver (x,y) and the receiver height. Transmitters should use a default height of 30m. In this experiment, you will only cosnider 1 receiver and 1 transmitter.
+You should investigate 4 different densities, baseline (no buildings), low density, medium density and high density. Report the wideband path loss(dB), Reference Signal Received Power (dBm), location of your trasnmitter and receiver (x,y) and the receiver height. Transmitters should use a default height of 30m. In this experiment, you will only cosnider 1 receiver and 1 transmitter. Choose the location of receivers and transmitters such that they are approximately 450m apart.
+
+Note: If you do not have any signal received, you could vary the distance or receiver height. Report this in your report.
 
 ## Task 2: Investigate the effect of material of building walls on signal strength
 
@@ -52,6 +54,20 @@ In this task, you will investigate the effect of material of building walls on s
 
 Using your program generated above, conduct an experiment on the medium density using 4 different materials, glass, concrete, metal and marble.
 
-Report the wideband path loss(dB), Reference Signal Received Power (dBm), location of your trasnmitter and receiver (x,y) and the receiver height. Transmitters should use a default height of 30m. In this experiment, you will only cosnider 1 receiver and 1 transmitter.
+Report the wideband path loss(dB), Reference Signal Received Power (dBm), location of your trasnmitter and receiver (x,y) and the receiver height. Transmitters should use a default height of 30m. In this experiment, you will only cosnider 1 receiver and 1 transmitter. Choose the location of receivers and transmitters such that they are approximately 450m apart.
 
-Bonus: This code has a random walk parameter, investigate how does the parameter changes the wideband path loss and reference signal received power. Provide suitable explanations for the results.
+Note: If you do not have any signal received, you could vary the distance or receiver height. Report this in your report.
+
+## Task 3: Investigate the effect of distance on signal strength
+
+In this task, you will investigate the effect of distance on signal propagation strength of 4G LTE signals.
+
+Using your 4 building densities code generated above, vary the distance between reciver and transmitter to find the line of sight distance vs non line of sight (sharp decrease in received signal power). 
+
+Report the wideband path loss(dB), Reference Signal Received Power (dBm), location of your trasnmitter and receiver (x,y) and the receiver height. Transmitters should use a default height of 30m. In this experiment, you will only cosnider 1 receiver and 1 transmitter. Plot a graph of reference signal received power against distance.
+
+Note: If you do not have any signal received, you could vary the distance or receiver height. Report this in your report.
+
+## Bonus
+
+ This code has a random walk parameter, investigate how does the parameter changes the wideband path loss and reference signal received power. Provide suitable explanations for the results.
